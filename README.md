@@ -18,7 +18,7 @@ I’m an Android Developer with one year of hands-on experience building modern,
 
 ---
 
-### 🛠 Tech Stack
+###  Tech Stack
 
 **Languages & Core**
   
