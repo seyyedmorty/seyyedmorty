@@ -48,9 +48,9 @@ I’m an Android Developer with one year of hands-on experience building modern,
 
 ---
 
-### ⭐ Featured Projects
+###  Featured Projects
 
-#### 📱 **HoshyarExam – Android Exam Application**
+####  **HoshyarExam – Android Exam Application**
 
 ---
 
@@ -59,7 +59,7 @@ I’m an Android Developer with one year of hands-on experience building modern,
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight" height="160"/>
 </p> -->
 
-### 📫 Contact Me
+###  Contact Me
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seyyedmorty@gmail.com)
 
